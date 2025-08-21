@@ -1,4 +1,5 @@
 # mcp-code-runner
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/axliupore/mcp-code-runner)](https://archestra.ai/mcp-catalog/axliupore__mcp-code-runner)
 
 [![smithery badge](https://smithery.ai/badge/@axliupore/mcp-code-runner)](https://smithery.ai/server/@axliupore/mcp-code-runner)
 
